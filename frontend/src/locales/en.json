@@ -1,0 +1,79 @@
+{
+  "brand": "Swadeshi",
+  "nav": {
+    "home": "Home",
+    "innovations": "Innovations",
+    "marketplace": "Marketplace",
+    "training": "Training",
+    "community": "Community",
+    "schemes": "Schemes",
+    "contact": "Contact",
+    "my_home": "My Home"
+  },
+  "hero": {
+    "title": "Student Innovation: Swadeshi for Atmanirbhar Bharat",
+    "subtitle": "Empowering Agriculture, FoodTech and Rural Development through local innovation and digital ecosystems.",
+    "cta_innovations": "Explore Innovations",
+    "cta_marketplace": "Open Marketplace"
+  },
+  "home": {
+    "precision": "Precision Farming",
+    "precision_desc": "Low-cost IoT sensors and analytics to optimize yields.",
+    "foodtech": "FoodTech",
+    "foodtech_desc": "Processing, packaging, and cold-chain solutions for MSMEs.",
+    "fintech": "Rural Fintech",
+    "fintech_desc": "Credit, insurance and direct marketplace access."
+  },
+  "stats": {
+    "innovations": "Innovations",
+    "farmers": "Farmers Impacted",
+    "districts": "Districts",
+    "partners": "Partners"
+  },
+  "cta": {
+    "title": "Build for Bharat",
+    "subtitle": "Contribute your projects, purchase local solutions, or join training programs to uplift rural India.",
+    "join": "Join Community",
+    "partner": "Partner with us"
+  },
+  "newsletter": {
+    "title": "Subscribe for updates",
+    "placeholder": "your@email",
+    "subscribe": "Subscribe"
+  },
+  "footer": {
+    "focus": "Focus",
+    "agriculture": "Agriculture",
+    "foodtech": "FoodTech",
+    "rural": "Rural Development",
+    "resources": "Resources",
+    "training": "Training",
+    "community": "Community",
+    "schemes": "Schemes",
+    "contact": "Contact",
+    "rights": "All rights reserved."
+  },
+  "pages": {
+    "innovations": "Student Innovations",
+    "marketplace": "Marketplace",
+    "training": "Training & Capacity Building",
+    "community": "Community",
+    "schemes": "Government Schemes & Grants",
+    "contact": "Contact",
+    "not_found": "Not Found"
+  },
+  "myhome": {
+    "welcome": "Welcome, {{name}}",
+    "subtitle": "Here is your personal dashboard.",
+    "quick_links": "Quick Links",
+    "recent": "Recent Items"
+  },
+  "lang": {
+    "label": "Language",
+    "en": "English",
+    "hi": "Hindi",
+    "kn": "Kannada",
+    "ta": "Tamil",
+    "te": "Telugu"
+  }
+}

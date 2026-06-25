@@ -1,0 +1,6 @@
+.stats{background:#f8fffb;border-top:1px solid #e9faf0;border-bottom:1px solid #e9faf0}
+@media (prefers-color-scheme: dark){.stats{background:#0d1713;border-color:#102920}}
+.stats-inner{max-width:1200px;margin:0 auto;padding:22px 20px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;text-align:center}
+.value{font-weight:800;font-size:1.6rem}
+.label{opacity:.8}
+@media(max-width:900px){.stats-inner{grid-template-columns:repeat(2,minmax(0,1fr))}}

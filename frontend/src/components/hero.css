@@ -1,0 +1,8 @@
+.hero{background:radial-gradient(1200px 400px at 20% -20%,#1a704f33,transparent),linear-gradient(180deg,#0c2c22,#071c15);color:#e8fff5;border-bottom:1px solid rgba(255,255,255,.08)}
+.hero-inner{max-width:1200px;margin:0 auto;padding:72px 20px;text-align:center}
+.hero h1{margin:0 0 10px 0;font-size:2.2rem}
+.hero p{opacity:.9;max-width:760px;margin:0 auto}
+.cta{margin-top:22px;display:flex;gap:12px;justify-content:center}
+.btn{padding:10px 16px;border-radius:10px;border:1px solid rgba(255,255,255,.2);color:#eafff7}
+.btn.primary{background:#1f8a63;border-color:#2fb381}
+.btn:hover{filter:brightness(1.05)}

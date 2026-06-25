@@ -1,0 +1,7 @@
+.newsletter{background:#fff}
+@media (prefers-color-scheme: dark){.newsletter{background:#0f1a15}}
+.newsletter-inner{max-width:1200px;margin:0 auto;padding:24px 20px;text-align:center}
+.row{display:flex;gap:8px;justify-content:center}
+.row input{padding:10px;border-radius:8px;border:1px solid #c8e7d8;min-width:260px}
+@media (prefers-color-scheme: dark){.row input{background:#0b1511;color:#e7fff4;border-color:#1e3e32}}
+.row button{padding:10px 14px;border-radius:8px;background:#1f8a63;color:#fff;border:1px solid #2fb381}

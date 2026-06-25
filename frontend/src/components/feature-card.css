@@ -1,0 +1,7 @@
+.feature-card{display:flex;gap:12px;align-items:flex-start;padding:14px;border:1px solid rgba(0,0,0,.08);background:#fff;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+@media (prefers-color-scheme: dark){.feature-card{background:#0f1a15;border-color:rgba(255,255,255,.08)}}
+.feature-card .icon{font-size:26px}
+.feature-card h3{margin:0 0 4px 0}
+.feature-card p{margin:0;opacity:.9}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}

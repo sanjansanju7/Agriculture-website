@@ -1,0 +1,30 @@
+.container{max-width:1200px;margin:0 auto;padding:22px 20px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{border:1px solid rgba(0,0,0,.08);padding:14px;border-radius:12px;background:#fff}
+@media (prefers-color-scheme: dark){.card{background:#0f1a15;border-color:rgba(255,255,255,.08)}}
+.list{display:grid;gap:8px}
+.form{display:grid;gap:10px;max-width:560px}
+.form input,.form textarea{padding:10px;border-radius:10px;border:1px solid #cfe9dd}
+@media (prefers-color-scheme: dark){.form input,.form textarea{background:#0b1511;color:#e7fff4;border-color:#1e3e32}}
+
+/* Marketplace additions */
+.search-row{display:flex;gap:12px;align-items:center;margin:12px 0 20px}
+.search-row input{flex:1;min-width:220px;padding:10px 12px;border-radius:10px;border:1px solid #cfe9dd}
+@media (prefers-color-scheme: dark){.search-row input{background:#0b1511;color:#e7fff4;border-color:#1e3e32}}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.btn-link{display:inline-block;padding:8px 12px;border:1px solid #cfe9dd;border-radius:999px;text-decoration:none;color:#0b573b;background:#eafff6;font-size:14px}
+@media (prefers-color-scheme: dark){.btn-link{background:#0f1a15;color:#e7fff4;border-color:#1e3e32}}
+
+/* Live Market Prices */
+.live-prices{margin:24px 0;display:grid;gap:10px}
+.live-controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.live-controls select{padding:8px 10px;border-radius:10px;border:1px solid #cfe9dd;background:#fff}
+@media (prefers-color-scheme: dark){.live-controls select{background:#0b1511;color:#e7fff4;border-color:#1e3e32}}
+.live-widget{width:100%;min-height:220px;border:0;border-radius:12px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+
+/* Map/Market Finder */
+.map-section{margin:24px 0;display:grid;gap:12px}
+.map-controls{display:flex;gap:10px;align-items:center}
+.map-controls input{flex:1;min-width:220px;padding:10px 12px;border-radius:10px;border:1px solid #cfe9dd}
+@media (prefers-color-scheme: dark){.map-controls input{background:#0b1511;color:#e7fff4;border-color:#1e3e32}}
+.map-frame{width:100%;height:360px;border:0;border-radius:12px;box-shadow:0 1px 3px rgba(0,0,0,.08)}

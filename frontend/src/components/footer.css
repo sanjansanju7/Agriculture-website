@@ -1,0 +1,9 @@
+.footer{margin-top:40px;background:#0e1f17;color:#cfe9dd}
+.footer-inner{max-width:1200px;margin:0 auto;padding:32px 20px}
+.footer .brand{font-weight:800;margin-bottom:16px}
+.footer .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.footer h4{margin:0 0 8px 0}
+.footer ul{list-style:none;padding:0;margin:0}
+.footer li{opacity:.9;margin:4px 0}
+.footer .copy{opacity:.7;margin-top:16px;text-align:center}
+@media (max-width:768px){.footer .cols{grid-template-columns:1fr}}

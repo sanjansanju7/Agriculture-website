@@ -1,0 +1,7 @@
+.nav-wrapper{position:sticky;top:0;background:linear-gradient(90deg,#0b3d2e,#166b49);border-bottom:1px solid rgba(255,255,255,.1);z-index:50}
+.nav-container{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:12px 20px;color:#fff}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;color:#fff}
+.brand-mark{font-size:20px}
+.nav-links{display:flex;gap:14px}
+.nav-links a{color:#e6fff4;padding:8px 10px;border-radius:8px}
+.nav-links a.active,.nav-links a:hover{background:rgba(255,255,255,.12)}
